@@ -1,0 +1,22 @@
+{
+    "accounts": {
+        "100001": {
+            "name": "jai",
+            "password": "2810",
+            "balance": 45000.0,
+            "transactions": [
+                "2026-01-11 14:32:08 - Account created with \u20b950000.0",
+                "2026-01-11 14:37:14 - Transferred \u20b95000.0 to 100002"
+            ]
+        },
+        "100002": {
+            "name": "jay",
+            "password": "2005",
+            "balance": 55000.0,
+            "transactions": [
+                "2026-01-11 14:36:49 - Account created with \u20b950000.0",
+                "2026-01-11 14:37:14 - Received \u20b95000.0 from 100001"
+            ]
+        }
+    }
+}
